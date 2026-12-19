@@ -25,7 +25,7 @@ class PointOfSaleApplicationTests {
     void helloEndpointReturnsExpectedMessage() throws Exception {
         mockMvc.perform(get("/"))
                 .andExpect(status().isOk())
-                .andExpect(content().string("Hello from spring boot application :)"));
+                .andExpect(content().string("Hello from New Test :)"));
     }
 
     @Test
