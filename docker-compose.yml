@@ -1,0 +1,9 @@
+services:
+  pos-app:
+    build: .
+    image: agdouz/pos
+    container_name: test-pos
+    ports:
+      - "8585:8282"
+    restart: unless-stopped
+
